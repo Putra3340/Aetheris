@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aetheris — One Platform. Every Digital Solution.</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<aside id="side"><div class="brand">Aetheris<small>Digital Solutions</small></div><nav id="nav"></nav></aside>
+<div id="main">
+<header>
+<button class="b" onclick="document.body.classList.toggle('col')" title="Ciutkan sidebar">☰</button>
+<input id="gs" placeholder="Cari klien, proyek, invoice, server, tiket..." oninput="gs(this.value)">
+<div id="sr" class="dd" hidden></div>
+<select id="qa" onchange="qa(this)"><option value="">+ Aksi Cepat</option><option value="clients">Klien baru</option><option value="projects">Proyek baru</option><option value="invoices">Invoice baru</option><option value="tickets">Tiket baru</option></select>
+<button class="b" onclick="toggleN()">🔔<i id="nb"></i></button>
+<div id="nd" class="dd" hidden></div>
+<select id="role" onchange="setRole(this.value)"></select>
+<div class="usr">Aditya Pratama<small id="rl">System Administrator · Aetheris Digital Solutions</small></div>
+</header>
+<h2 id="title"></h2>
+<main id="view"></main>
+</div>
+<div id="modal" hidden onclick="if(event.target===this)closeM()"><div class="mb" id="mb"></div></div>
+<div id="toast"></div>
+<script src="script.js"></script>
+</body>
+</html>
